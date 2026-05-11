@@ -1,0 +1,14 @@
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\bin\Debug\net8.0\QuadraticEquation.exe
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\bin\Debug\net8.0\QuadraticEquation.deps.json
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\bin\Debug\net8.0\QuadraticEquation.runtimeconfig.json
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\bin\Debug\net8.0\QuadraticEquation.dll
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\bin\Debug\net8.0\QuadraticEquation.pdb
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.AssemblyInfoInputs.cache
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.AssemblyInfo.cs
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.csproj.CoreCompileInputs.cache
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.dll
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\refint\QuadraticEquation.dll
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.pdb
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\QuadraticEquation.genruntimeconfig.cache
+C:\Users\Sch\Desktop\gitbranching\QuadraticEquationSolution\src\QuadraticEquation\obj\Debug\net8.0\ref\QuadraticEquation.dll
